@@ -12,6 +12,17 @@ variable "environments" {
   }
 }
 
+# variable "prefixes" {
+#   type = map(string)
+#   default = {
+#     "prod" = "10.0.0.0/16"
+#     "qa" = "10.1.0.0/16"
+#   }
+# }
+
+
+
+
 variable "adminusername" {
   type = string
   default = "devopsuser"

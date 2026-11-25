@@ -107,3 +107,9 @@ resource "azurerm_resource_group" "countdemo" {
 }
 
 
+
+
+TAG = "v1.0.${build.buildid}"
+
+policies 
+

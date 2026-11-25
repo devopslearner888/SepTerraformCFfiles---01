@@ -1,0 +1,26 @@
+1 try { . "c:\Users\user\AppData\Local\Programs\Microsoft VS Code\261c84cb1e\resources\app\out\vs\workbench\contrib\...
+   2 clear                                                                                                                
+   3 cd .\Azure\importdemo\                                                                                               
+   4 terraform init                                                                                                       
+   5 terraform validate                                                                                                   
+   6 clear                                                                                                                
+   7 terraform import azurerm_resource_group.rg /subscriptions/eb2e4db4-1889-4351-9b48-102efd8a3a57/resourceGroups/rg-i...
+   8 clear                                                                                                                
+   9 terraform import azurerm_storage_account.sa subscriptions/eb2e4db4-1889-4351-9b48-102efd8a3a57/resourceGroups/rg-i...
+  10 terraform import azurerm_virtual_network.vnet /subscriptions/eb2e4db4-1889-4351-9b48-102efd8a3a57/resourceGroups/r...
+  11 clear                                                                                                                
+  12 terraform import azurm_subnet.snet subscriptions/eb2e4db4-1889-4351-9b48-102efd8a3a57/resourceGroups/rg-import-dem...
+  13 terraform import azurem_subnet.snet subscriptions/eb2e4db4-1889-4351-9b48-102efd8a3a57/resourceGroups/rg-import-de...
+  14 clear                                                                                                                
+  15 terraform import azurerm_subnet.snet subscriptions/eb2e4db4-1889-4351-9b48-102efd8a3a57/resourceGroups/rg-import-d...
+  16 terraform state list                                                                                                 
+  17 terraform state show azurerm_storage_account.sa                                                                      
+  18 clear                                                                                                                
+  19 terraform plan                                                                                                       
+  20 terraform plan                                                                                                       
+  21 terraform plan                                                                                                       
+  22 terraform apply --auto-approve                                                                                       
+  23 terraform plan                                                                                                       
+  24 terraform apply --auto-approve                                                                                       
+  25 terraform apply --auto-approve                                                                                       
+  26 terraform destroy 
