@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Terraform Data &amp; Provisioners Lab</title></head>
+<body style="font-family: Arial, sans-serif; margin: 40px;">
+  <h1>Hello from ${vm_name}</h1>
+  <p>This VM was configured automatically by <b>Terraform provisioners (file + remote-exec)</b> - nobody logged in.</p>
+  <h3>Values read with Terraform DATA sources</h3>
+  <ul>
+    <li>Region (from existing resource group): ${location}</li>
+    <li>Existing VNet: ${vnet_name} (${vnet_space})</li>
+    <li>Existing Subnet: ${subnet_name}</li>
+  </ul>
+</body>
+</html>

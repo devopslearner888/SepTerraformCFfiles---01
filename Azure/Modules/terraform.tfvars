@@ -1,4 +1,4 @@
-resource_group_name = "rg-module-default"
+rg_name = "rg-module-default"
 location = "canadacentral"
 
 storage_account_name = "amessa1989nov"
